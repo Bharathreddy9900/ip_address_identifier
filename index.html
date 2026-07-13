@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Visual IP Analyzer & DNS Resolver</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="app-card">
+        <h1>🔍 Visual IP Analyzer & DNS Lookup</h1>
+        <p class="subtitle">Enter an IP address to validate format, classify scopes, and resolve live public DNS mappings.</p>
+
+        <div class="input-container">
+            <input type="text" id="ipInput" placeholder="Try 8.8.8.8 or 1.1.1.1">
+            <button onclick="processIPAddress()">Analyze IP</button>
+        </div>
+
+        <div id="resultBox" class="result-box hidden">
+            
+            <div class="badge-container">
+                <span id="versionBadge" class="badge">IPv4</span>
+                <span id="classBadge" class="badge class-badge">Class C</span>
+            </div>
+
+            <div class="dns-section">
+                <h4>🌐 Reverse DNS Hostname</h4>
+                <div id="dnsResult" class="dns-result">Resolving...</div>
+            </div>
+
+            <div class="anatomy-section">
+                <h4>📌 IP Address Anatomy</h4>
+                <div id="anatomyVisual" class="anatomy-visual"></div>
+                <p class="anatomy-caption">The highlighted part determines the structural classification.</p>
+            </div>
+            
+            <div class="tutor-section">
+                <h4>🎓 Step-by-Step Breakdown</h4>
+                <ol class="step-list" id="stepList"></ol>
+            </div>
+
+            <div class="info-section">
+                <h4>💡 Practical Context</h4>
+                <p id="practicalContext"></p>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
